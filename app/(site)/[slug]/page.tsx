@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getAllPageSlugs, getFaqs, getPage, getSettings } from "@/lib/sanity";
 import EnquiryForm from "@/components/EnquiryForm";
 import FounderStory from "@/components/FounderStory";
+import FounderVideo from "@/components/FounderVideo";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -161,6 +162,17 @@ export default async function P({ params }: Params) {
             />
           </div>
         )}
+        <section className="craft-video-section" aria-labelledby="craft-video-title">
+          <div className="craft-video-content">
+            <div className="craft-video-heading">
+              <p className="kick dark">A note from our founder</p>
+              <h2 id="craft-video-title">Meet the founder</h2>
+            </div>
+            <div className="craft-founder-video-frame">
+              <FounderVideo />
+            </div>
+          </div>
+        </section>
         <FounderStory s={s} />
       </>
     );
