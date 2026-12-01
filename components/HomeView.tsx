@@ -178,6 +178,9 @@ export default function HomeView({
             <Link className="btn ghost" href="/contact">
               Enquire now
             </Link>
+            <Link className="btn ghost" href="/our-craft#founder-video">
+              Watch our story
+            </Link>
           </motion.div>
         </motion.div>
         <motion.div className="cue" style={{ opacity: cueOp }} aria-hidden="true">

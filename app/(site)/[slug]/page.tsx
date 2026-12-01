@@ -162,7 +162,11 @@ export default async function P({ params }: Params) {
             />
           </div>
         )}
-        <section className="craft-video-section" aria-labelledby="craft-video-title">
+        <section
+          id="founder-video"
+          className="craft-video-section"
+          aria-labelledby="craft-video-title"
+        >
           <div className="craft-video-content">
             <div className="craft-video-heading">
               <p className="kick dark">A note from our founder</p>
