@@ -73,7 +73,7 @@ export default function FounderStory({ s }: { s: Settings }) {
                         ) : (
                             <div className="founder-mono">
                                 <Image
-                                    src="/founder.png"
+                                    src="/IMG_1433.PNG"
                                     alt="Loom Craftz"
                                     width={940}
                                     height={672}
